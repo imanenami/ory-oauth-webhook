@@ -1,0 +1,11 @@
+venv/
+build/
+.tox/
+.coverage
+__pycache__/
+*.py[cod]
+.vscode
+.idea
+.python-version
+*.srl
+crash.log
